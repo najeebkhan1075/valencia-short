@@ -1,0 +1,86 @@
+{
+ "duration_s": 68.283,
+ "flash": [
+  115,
+  119
+ ],
+ "fps": 30,
+ "note": "1 hook wreck sight of shore, 2 setting sailing, 3 storm dead reckoning compass, 4 struck reef, 5 fifty metres cliffs, 6 empty lifeboats surf, 7 deck rigging wait, 8 luckily trek telegraph, 9 unluckily rescue ship breakers raft, 10 forty hours funnel falls golden, 11 memorial flowers golden, 12 surf analogy rope gap high view, 13 lighthouse trail builders, 14 shelter telegraph welcome, 15 hikers light guards golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 115
+  },
+  {
+   "id": 2,
+   "a": 115,
+   "b": 363
+  },
+  {
+   "id": 3,
+   "a": 363,
+   "b": 479
+  },
+  {
+   "id": 4,
+   "a": 479,
+   "b": 605
+  },
+  {
+   "id": 5,
+   "a": 605,
+   "b": 827
+  },
+  {
+   "id": 6,
+   "a": 827,
+   "b": 985
+  },
+  {
+   "id": 7,
+   "a": 985,
+   "b": 1096
+  },
+  {
+   "id": 8,
+   "a": 1096,
+   "b": 1220
+  },
+  {
+   "id": 9,
+   "a": 1220,
+   "b": 1339
+  },
+  {
+   "id": 10,
+   "a": 1339,
+   "b": 1472
+  },
+  {
+   "id": 11,
+   "a": 1472,
+   "b": 1596
+  },
+  {
+   "id": 12,
+   "a": 1596,
+   "b": 1697
+  },
+  {
+   "id": 13,
+   "a": 1697,
+   "b": 1817
+  },
+  {
+   "id": 14,
+   "a": 1817,
+   "b": 1945
+  },
+  {
+   "id": 15,
+   "a": 1945,
+   "b": 2049
+  }
+ ]
+}

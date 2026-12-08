@@ -1,0 +1,4 @@
+# SS Valencia short
+Queue 4 #7 cartoon 3D short: SS Valencia (1906) — San Francisco to Seattle, storm/fog dead reckoning, struck reef near Pachena Point off Vancouver Island, driven onto rocks fifty metres from hundred-foot cliffs, empty lifeboats lost in surf, people waited on deck/rigging, survivors trekked and followed telegraph line, rescue ships could not cross breakers, forty hours breaking apart, 136 lost (never shown) / 37 survived, memorial flowers, Pachena Point lighthouse + Dominion Lifesaving/West Coast Trail, hikers today. Respectful, memorial/rescue focus, no bodies/death jokes.
+Composition ValenciaShort, 2049 frames, 30 fps, 2K 1440x2560 final.
+Workflow: ~/workspace/valencia-workflow-render.yml (add via GitHub web UI, trigger, watchman). 20 chunks, env-mode CHUNK_START/CHUNK_END/SCALE=1.3333, %05d.jpeg stitch, -framerate 30 before -i, no -shortest. GitHub is the render platform. Repo najeebkhan1075/valencia-short (no workflow files in repo push).
